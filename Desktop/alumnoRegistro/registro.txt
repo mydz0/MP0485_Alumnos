@@ -1,0 +1,2 @@
+nombre=Polly, apellido=Ko, edad=25, cursos=Program, DNI=45621n
+nombre=Kolly, apellido=Po, edad=26, cursos=prog, DNI=125c
